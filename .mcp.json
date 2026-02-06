@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "substack-api": {
+      "command": "npx",
+      "args": ["-y", "substack-mcp@latest"],
+      "env": {
+        "SUBSTACK_PUBLICATION_URL": "",
+        "SUBSTACK_SESSION_TOKEN": "",
+        "SUBSTACK_USER_ID": ""
+      },
+      "description": "Substack API — create drafts, manage posts, fetch subscriber data, publish content"
+    },
+    "~~communication": {
+      "description": "Communication tools (Slack, email) for sharing published links and coordinating with collaborators. Replace with your preferred MCP server.",
+      "disabled": true
+    },
+    "~~analytics": {
+      "description": "Analytics platform (Amplitude, Mixpanel, etc.) for tracking newsletter open rates and click-through data. Replace with your preferred MCP server.",
+      "disabled": true
+    },
+    "~~project-tracker": {
+      "description": "Project management tool (Notion, Linear, Asana) for tracking editorial calendar and content pipeline. Replace with your preferred MCP server.",
+      "disabled": true
+    },
+    "~~design": {
+      "description": "Design tool (Canva, Figma) for creating newsletter header images and social cards. Replace with your preferred MCP server.",
+      "disabled": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Don't commit filled-in MCP credentials
+# .mcp.json is tracked (with empty placeholders), but watch for local edits
+*.local
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

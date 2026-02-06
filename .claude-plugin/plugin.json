@@ -1,0 +1,7 @@
+{
+  "name": "substack-content-manager",
+  "version": "1.0.0",
+  "description": "End-to-end Substack newsletter management — draft posts, schedule publishing, manage series, enforce brand voice, track subscriber growth, repurpose content across formats, and automate your editorial calendar.",
+  "author": "custom",
+  "tags": ["content", "newsletter", "substack", "publishing", "marketing"]
+}
